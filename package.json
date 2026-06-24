@@ -1,0 +1,20 @@
+{
+  "name": "urbangrid",
+  "version": "1.0.0",
+  "description": "=# 🚀 UrbanGrid - Infrastructure Demand & Supply Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "N S Puneeth <puneethns2360@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  }
+}
